@@ -1,0 +1,22 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.leclowndu93150.perfectspawn.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "refmap": "perfectspawn.refmap.json",
+  "mixins": [
+    "MixinChunkProviderServer",
+    "MixinDimensionType",
+    "MixinPlayerList",
+    "MixinPlayerRespawn",
+    "MixinServerPlayer"
+  ],
+  "client": [
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}
